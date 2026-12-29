@@ -1,12 +1,28 @@
 {
-	"Pi-Switch": {
-    			"debug": {
-      					"version": "2.5.9",
-						"url": "https://raw.githubusercontent.com/ChampOnBon/Onvis/master/Pi-Switch/dfu_application.zip",
-						"sha256": "1a6cdb20cfe00523a744fb3faeb13e2c0f60b1fafbe27f56247b58a9f3c46029",
-						"description": "Pi-Switch 2.5.9 BLE SMP OTA 测试（有日志版）"
-    					}
-  	},
+	"pi": {
+		"debug": {
+			"integer": 51,
+			"string": "2.5.10",
+			"label": "pi",
+			"number": 15,
+			"date": 20261229,
+			"url": "https://raw.githubusercontent.com/ChampOnBon/Onvis/master/pi/debug.bin",
+			"sha256": "6cd38c88456db400c797e2b4c6339451eff5f51ec62390a2bb69ab4be7209fd1",
+			"description": "debug",
+			"note": "Smoother LED ring transitions across all six knob modes. Debug test build with logging."
+		},
+		"release": {
+			"integer": 51,
+			"string": "2.5.10",
+			"label": "pi",
+			"number": 15,
+			"date": 20261229,
+			"url": "https://raw.githubusercontent.com/ChampOnBon/Onvis/master/pi/release.bin",
+			"sha256": "cb5ee68bc9798e10ac2de2822dae1c85519bb18d9c7f4f33de25f9ad158ed36d",
+			"description": "release",
+			"note": "Smoother LED ring transitions across all six knob modes. Release configuration for testing with logging off."
+		}
+	},
 	"S1":{
 		"debug":{
 			"version" : "1.0.0",
