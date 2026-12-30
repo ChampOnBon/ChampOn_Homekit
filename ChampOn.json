@@ -1,5 +1,5 @@
 {
-	"pi": {
+	"Pi-Switch": {
 		"debug": {
 			"integer": 51,
 			"string": "2.5.10",
@@ -22,6 +22,10 @@
 			"description": "release",
 			"note": "Smoother LED ring transitions across all six knob modes. Release configuration for testing with logging off."
 		}
+	},
+	"Pi-HS3": {
+    	"debug": {},
+    	"release": {}
 	},
 	"S1":{
 		"debug":{
